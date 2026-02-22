@@ -1,0 +1,20 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+      {
+        "label": "Run PHM Dashboard (Streamlit)",
+        "type": "shell",
+        "command": "bash",
+        "args": [
+          "-lc",
+          "cd \"${workspaceFolder}\" && source .venv/bin/activate && streamlit run app/dashboard.py"
+        ],
+        "problemMatcher": [],
+        "isBackground": true,
+        "presentation": {
+          "reveal": "always",
+          "panel": "dedicated"
+        }
+      }
+    ]
+  }
